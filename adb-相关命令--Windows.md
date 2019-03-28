@@ -54,4 +54,26 @@ SDK Manager会将其安装在android_sdk/platform-tools/。
   adb -s 设备的序列号 uninstall 要卸载的package id
 ```  
 
+#### 4、android shell下手动修改分辨率和density（dpi）的方法
+覆盖设备显示大小。此命令有助于通过使用大屏幕设备模拟小屏幕分辨率来测试不同屏幕尺寸的应用，反之亦然。
+```
+wm size 1080x1920 把分辨率设置为1080P
+
+wm density 320 设置densityDpi为320
+
+wm size reset 恢复分辨率
+
+wm density reset 恢复densityDpi
+
+dumpsys window displays 查看设置
+
+如果上面命令不能使用，可用下面命令试试
+
+am display-size 1080x1920 把分辨率设置为1080P
+
+am display-density 320 设置densityDpi为320
+```
+
+
+
   
