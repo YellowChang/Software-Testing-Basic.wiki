@@ -73,6 +73,7 @@ am display-size 1080x1920 把分辨率设置为1080P
 
 am display-density 320 设置densityDpi为320
 ```
+**注意：分辨率和density（dpi）结合才能测出最终效果**
 
 
 
