@@ -20,7 +20,7 @@ SDK Manager会将其安装在android_sdk/platform-tools/。
 
 #### 2、开始adb命令
  - 2.1 
- win10下 搜索 “编辑系统环境变量”，进入编辑系统环境变量界面。新建系统变量：变量名=PATH；变量值=platform-tools文件夹路径（C:\Users\PVer\AppData\Local\Android\Sdk\platform-tools）。点击确定即可
+ win10下 搜索 “编辑系统环境变量”，进入编辑系统环境变量界面。新建系统变量：变量名=PATH；变量值=platform-tools文件夹路径（C:\Users\PVer\AppData\Local\Android\Sdk\platform-tools）。点击确定即可 （注意：设置完毕如果未生效需要重启电脑）
  - 2.2
   搜索cmd 进入终端窗口，随意输入一个adb命令（比如：adb devices），即可执行。 
   如果提示“'adb' 不是内部或外部命令，也不是可运行的程序或批处理文件。”  则使用cd命令切换到“platform-tools文件夹路径”，再执行即可。
