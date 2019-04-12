@@ -76,6 +76,6 @@ am display-density 320 设置densityDpi为320
 ```
 **注意：分辨率和density（dpi）结合才能测出最终效果**
 
-
+https://user-gold-cdn.xitu.io/2018/10/12/166664b25d6bb326?imageView2/0/w/1280/h/960/format/webp/ignore-error/1
 
   
