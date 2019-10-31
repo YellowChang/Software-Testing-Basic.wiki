@@ -54,6 +54,13 @@ SDK Manager会将其安装在android_sdk/platform-tools/。
   adb shell pm list packages  #找到要卸载的package id
   adb -s 设备的序列号 uninstall 要卸载的package id
 ```  
+###### 3.3 抓取某个app的日志
+```  
+adb shell "logcat | grep  com.shoplex.plex" >F:\log.txt
+adb shell "logcat | grep  com.pandavpn.androidproxy" >F:\log.txt
+adb shell "logcat | grep  com.pandavpnfree.androidproxy" >F:\log.txt
+```  
+
 
 #### 4、android shell下手动修改分辨率和density（dpi）的方法
 覆盖设备显示大小。此命令有助于通过使用大屏幕设备模拟小屏幕分辨率来测试不同屏幕尺寸的应用，反之亦然。
