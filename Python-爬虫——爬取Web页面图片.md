@@ -1,5 +1,6 @@
 从网页页面上批量下载jpg格式图片，并按照数字递增命名保存到指定的文件夹。
 Web地址：http://p.weather.com.cn/2017/06/2720826.shtml#p=1 
+```
 import urllib
 import urllib.request
 import re #正则表达式
@@ -32,6 +33,7 @@ def get_image(html):
 url='http://p.weather.com.cn/2017/06/2720826.shtml#p=1'
 html=load_page(url)
 get_image(html)
+```
 
 正则表达式相关知识：
 https://deerchao.net/tutorials/regex/regex.htm 
