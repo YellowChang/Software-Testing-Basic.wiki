@@ -1,3 +1,7 @@
+## 比较好的两篇文章：
+1、Xpath定位：https://www.cnblogs.com/qican/p/13183791.html
+2、CSS定位：https://www.cnblogs.com/qican/p/13202501.html
+
 ## Css定位
 Selenium极力推荐使用CSS 定位，而不是XPath来定位元素，原因是CSS 定位比XPath 定速度快，语法也更加简洁。 
 #### CSS常用定位方法
