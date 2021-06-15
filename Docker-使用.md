@@ -5,5 +5,7 @@
 - 4、列出已经下载下来的镜像：docker image ls 
 - 5、删除本地镜像：docker image rm 镜像ID的前3个字符/镜像名/镜像摘要
 -  6、启动已终止容器：docker container start 容器ID
+- 7、进入容器：docker attach 容器ID
+- 8、删除容器：docker container rm 容器ID
 
 ##### 参考链接：https://yeasy.gitbook.io/docker_practice/image/commit
