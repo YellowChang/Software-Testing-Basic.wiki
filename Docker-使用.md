@@ -6,4 +6,4 @@
 - 5、删除本地镜像：docker image rm 镜像ID的前3个字符/镜像名/镜像摘要
 -  6、
 
-######参考链接：https://yeasy.gitbook.io/docker_practice/image/commit
+#####参考链接：https://yeasy.gitbook.io/docker_practice/image/commit
